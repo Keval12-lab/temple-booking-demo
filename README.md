@@ -13,6 +13,8 @@ How much rent remains after a customer pays an advance and a second instalment? 
 | Change the extra payment to ₹1,600 | ₹100 credit |
 | Clear a field | Validation message |
 
+[View mobile screenshot](mobile.png) · Checked in Chromium at 360 px and 1100 px for balance, credit, settlement, invalid input and reset. No external requests were observed.
+
 ## Implementation
 
 The demo uses plain HTML, CSS and JavaScript. Native numeric inputs constrain the values. Each change recalculates the result and announces it through a live output. Reset restores the example.
